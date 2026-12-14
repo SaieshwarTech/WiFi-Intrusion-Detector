@@ -6,35 +6,35 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> ESP32 in promiscuous mode detects 802.11 deauth frames and alerts on nearby Wi-Fi attacks.
+> Wi-Fi Deauth / Intrusion Detector
 
-An **ESP32 IoT security** project focused on wireless attack detection, packet sniffing. monitor only.
+An **ESP32 IoT security** project focused on secure embedded design.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
 
 ---
 
-## 🧠 Concept
-ESP32 in promiscuous mode detects 802.11 deauth frames and alerts on nearby Wi-Fi attacks.
+## Concept
+Secure ESP32-based embedded system demonstrating practical IoT security.
 
-## 🔐 Security Angle
-Wireless attack detection, packet sniffing. Monitor only.
+## Security Angle
+Secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
 
-## 🛠️ Hardware
-`ESP32, buzzer, LED`
+## Hardware
+`ESP32`
 
-## 🧭 Architecture & Data Flow
+## Architecture & Data Flow
 
 ```mermaid
 flowchart LR
-    A["Wi-Fi packets<br/>(Input)"] --> B["ESP32<br/>(Controller)"]
-    B --> C["Buzzer + Dashboard alert<br/>(Output)"]
+    A["Sensor<br/>(Input)"] --> B["ESP32<br/>(Controller)"]
+    B --> C["Secure Output<br/>(Output)"]
     B --> D["Wi-Fi / TLS / MQTT"]
     D --> E["Backend (Node/Express)"]
     E --> F[("MongoDB")]
     F --> G["Dashboard"]
 ```
 
-## 📂 Project Structure
+## Project Structure
 ```
 02-WiFi-Intrusion-Detector/
 ├── main.ino       # ESP32 starter firmware
@@ -42,24 +42,24 @@ flowchart LR
 └── README.md      # this file
 ```
 
-## 🚀 Getting Started
+## Getting Started
 1. Open `main.ino` in the **Arduino IDE** or **PlatformIO**.
 2. Select board **ESP32 Dev Module** and the correct serial port.
-3. Wire the hardware per `diagram.txt` (⚠️ ESP32 GPIO is **3.3 V** logic — share a common GND).
+3. Wire the hardware per `diagram.txt` (ESP32 GPIO is **3.3 V** logic — share a common GND).
 4. Upload and open the Serial Monitor at **115200 baud**.
 
-## ⚠️ Security Notes
+## Security Notes
 - Never hardcode Wi-Fi / API secrets — load them securely at runtime.
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
-## 🏷️ Topics
+## Topics
 `esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `wifi` `intrusion` `detector`
 
 ---
 
-### 👤 Author
+### Author
 **Saieshwar** · [SaieshwarTech](https://github.com/SaieshwarTech)
 
-### 📜 License
+### License
 Released under the **MIT License** — see [LICENSE](LICENSE). © 2026 Saieshwar.
