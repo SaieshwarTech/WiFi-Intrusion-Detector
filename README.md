@@ -6,21 +6,21 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> Secure ESP32-based embedded system demonstrating practical IoT security.
+> ESP32 IoT security project (Arduino/C++): ESP32 in promiscuous mode detects 802.11 deauth frames and alerts on nearby Wi-Fi attacks
 
-An **ESP32 IoT security** project focused on secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+An **ESP32 IoT security** project focused on wireless attack detection, packet sniffing. monitor only.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
 
 ---
 
 ## Concept
-Secure ESP32-based embedded system demonstrating practical IoT security.
+ESP32 in promiscuous mode detects 802.11 deauth frames and alerts on nearby Wi-Fi attacks.
 
 ## Security Angle
-Secure-by-design embedded firmware: integrity, authentication and tamper-evidence.
+Wireless attack detection, packet sniffing. Monitor only.
 
 ## Hardware
-`ESP32`
+`ESP32, buzzer, LED`
 
 ## Architecture & Data Flow
 
@@ -53,8 +53,13 @@ WiFi-Intrusion-Detector/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Wi-Fi Deauth / Intrusion Detector · ESP32 · ESP32, buzzer, LED · Wireless attack detection, packet sniffing. Monitor only. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `wifi` `intrusion` `detector`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `wifi` `intrusion-detection` `wifi-security` `authentication` `intrusion` `detector`
 
 ---
 
