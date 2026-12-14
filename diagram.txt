@@ -1,0 +1,13 @@
+Wi-Fi Deauth / Intrusion Detector
+=================================
+
+   +-----------------+     +-------------------+     +------------------+
+   | Wi-Fi packets   | --> |      ESP32        | --> | Buzzer + Dashboa |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
